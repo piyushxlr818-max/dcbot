@@ -1,0 +1,20 @@
+{
+  "name": "discord-security-bot",
+  "version": "1.0.0",
+  "description": "Server security status monitoring bot - Owner only",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": ["discord", "bot", "security", "monitoring"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "discord.js": "^14.15.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}

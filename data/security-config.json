@@ -1,0 +1,27 @@
+{
+  "enabled": true,
+  "bannedWords": [],
+  "bannedLinks": [],
+  "bannedDomains": [],
+  "spamThreshold": 5,
+  "spamTimeWindow": 5000,
+  "autoDeleteLinks": true,
+  "blockAllLinks": true,
+  "blockImages": true,
+  "whitelistLinks": [],
+  "muteOnSpam": true,
+  "autoBanEnabled": true,
+  "autoBanViolationThreshold": 3,
+  "autoBanTimeWindow": 3600000,
+  "userViolations": {
+    "894832793996124210": []
+  },
+  "userSpamCount": {
+    "894832793996124210": [
+      1767456493282,
+      1767456493288,
+      1767456493298,
+      1767456493315
+    ]
+  }
+}

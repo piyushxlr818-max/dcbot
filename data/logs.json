@@ -1,0 +1,125 @@
+{
+  "voiceLogs": [],
+  "chatLogs": [
+    {
+      "timestamp": "2026-01-03T16:00:57.080Z",
+      "guildId": "1360839407682195547",
+      "channelId": "1450860650443178287",
+      "channelName": "gehri-baatchit",
+      "userId": "894832793996124210",
+      "username": "piyushxlr",
+      "userTag": "piyushxlr",
+      "content": "/setautologs enabled:true recipient:<@894832793996124210> events:voice,chat,channel",
+      "messageId": "1457041058490749143",
+      "attachments": [],
+      "mentions": [
+        "piyushxlr"
+      ],
+      "edited": null,
+      "reaction_count": 0
+    },
+    {
+      "timestamp": "2026-01-03T16:08:13.281Z",
+      "guildId": "1360839407682195547",
+      "channelId": "1457042377846951947",
+      "channelName": "logs",
+      "userId": "894832793996124210",
+      "username": "piyushxlr",
+      "userTag": "piyushxlr",
+      "content": "/postlogs type:all",
+      "messageId": "1457042887987433494",
+      "attachments": [],
+      "mentions": [],
+      "edited": null,
+      "reaction_count": 0
+    },
+    {
+      "timestamp": "2026-01-03T16:08:13.287Z",
+      "guildId": "1360839407682195547",
+      "channelId": "1457042377846951947",
+      "channelName": "logs",
+      "userId": "894832793996124210",
+      "username": "piyushxlr",
+      "userTag": "piyushxlr",
+      "content": "/postlogs type:all",
+      "messageId": "1457042887987433494",
+      "attachments": [],
+      "mentions": [],
+      "edited": null,
+      "reaction_count": 0
+    },
+    {
+      "timestamp": "2026-01-03T16:08:13.296Z",
+      "guildId": "1360839407682195547",
+      "channelId": "1457042377846951947",
+      "channelName": "logs",
+      "userId": "894832793996124210",
+      "username": "piyushxlr",
+      "userTag": "piyushxlr",
+      "content": "/postlogs type:all",
+      "messageId": "1457042887987433494",
+      "attachments": [],
+      "mentions": [],
+      "edited": null,
+      "reaction_count": 0
+    },
+    {
+      "timestamp": "2026-01-03T16:08:13.314Z",
+      "guildId": "1360839407682195547",
+      "channelId": "1457042377846951947",
+      "channelName": "logs",
+      "userId": "894832793996124210",
+      "username": "piyushxlr",
+      "userTag": "piyushxlr",
+      "content": "/postlogs type:all",
+      "messageId": "1457042887987433494",
+      "attachments": [],
+      "mentions": [],
+      "edited": null,
+      "reaction_count": 0
+    },
+    {
+      "timestamp": "2026-01-03T16:08:35.184Z",
+      "guildId": null,
+      "channelId": "1457036236953882766",
+      "userId": "894832793996124210",
+      "username": "piyushxlr",
+      "userTag": "piyushxlr",
+      "content": "/postlogs type:all",
+      "messageId": "1457042980006400165",
+      "attachments": [],
+      "mentions": [],
+      "edited": null,
+      "reaction_count": 0
+    },
+    {
+      "timestamp": "2026-01-03T16:08:35.191Z",
+      "guildId": null,
+      "channelId": "1457036236953882766",
+      "userId": "894832793996124210",
+      "username": "piyushxlr",
+      "userTag": "piyushxlr",
+      "content": "/postlogs type:all",
+      "messageId": "1457042980006400165",
+      "attachments": [],
+      "mentions": [],
+      "edited": null,
+      "reaction_count": 0
+    }
+  ],
+  "channelLogs": [
+    {
+      "timestamp": "2026-01-03T16:06:11.663Z",
+      "action": "CREATED",
+      "guildId": "1360839407682195547",
+      "channelId": "1457042377846951947",
+      "channelName": "logs",
+      "channelType": 0,
+      "parent": "status",
+      "topic": "None",
+      "nsfw": false,
+      "position": 1
+    }
+  ],
+  "maxLogsPerCategory": 1000
+}

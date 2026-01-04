@@ -1,0 +1,13 @@
+{
+  "autoDelivery": {
+    "enabled": false,
+    "recipientId": null,
+    "channelId": null,
+    "events": {
+      "voice": false,
+      "chat": false,
+      "channel": false
+    },
+    "dm": true
+  }
+}

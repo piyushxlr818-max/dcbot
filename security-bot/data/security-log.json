@@ -1,0 +1,26 @@
+{
+  "memberJoins": [
+    {
+      "timestamp": "2026-01-03T15:55:42.717Z",
+      "userId": "651095740390834176",
+      "memberTag": "Security#1120",
+      "guild": "PIYUSHXLR",
+      "guildId": "1360839407682195547",
+      "createdAt": "2019-12-02T16:22:01.283Z"
+    }
+  ],
+  "memberLeaves": [
+    {
+      "timestamp": "2026-01-03T15:56:10.392Z",
+      "userId": "651095740390834176",
+      "memberTag": "Security#1120",
+      "guild": "PIYUSHXLR",
+      "guildId": "1360839407682195547",
+      "roles": "@everyone"
+    }
+  ],
+  "roleChanges": [],
+  "channelChanges": [],
+  "bans": [],
+  "warnings": []
+}
