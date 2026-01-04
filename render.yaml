@@ -1,0 +1,15 @@
+services:
+  - type: worker
+    name: discord-bot
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: DISCORD_TOKEN
+        scope: build,runtime
+      - key: CLIENT_ID
+        scope: build,runtime
+      - key: NODE_ENV
+        value: production
+        scope: build,runtime
